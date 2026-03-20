@@ -1,2 +1,3 @@
-# flex-recipe-manager-7uid
-Automated issue comment bot repository
+# Flex Recipe Manager 7Uid
+
+Automated issue comment bot repository.
